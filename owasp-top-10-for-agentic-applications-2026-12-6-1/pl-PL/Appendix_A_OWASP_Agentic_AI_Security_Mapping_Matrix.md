@@ -19,11 +19,11 @@ ASI 06 – Zatrucie pamięci i kontekstu LLM01:2025 Wstrzyknięcie promptu · LL
 
 ASI 07 – Niebezpieczna komunikacja między agentami LLM02:2025 Ujawnienie wrażliwych informacji · LLM06:2025 Nadmierna sprawczość T12 Zatrucie komunikacji agentów · T16 Nadużycie niebezpiecznego protokołu między agentami Manipulacja pamięcią i kontekstem agenta
 
-ASI 08 – Awarie kaskadowe LLM01:2025 Wstrzyknięcie promptu · LLM04 Zatrucie danych i modelu · LLM06:2025 Nadmierna sprawczość T5 Ataki kaskadowej halucynacji · T8 Niezaprzeczalność i możliwość śledzenia Awarie kaskadowe agenta
+ASI 08 – Awarie kaskadowe LLM01:2025 Wstrzyknięcie promptu · LLM04 Zatrucie danych i modelu · LLM06:2025 Nadmierna sprawczość T5 Ataki kaskadowej halucynacji · T8 Odrzucenie i niemożność śledzenia Awarie kaskadowe agenta
 
-ASI 09 – Wykorzystanie zaufania człowiek-agent LLM01:2025 Wstrzyknięcie promptu · LLM05:2025 Nieprawidłowa obsługa wyników · LLM06:2025 Nadmierna sprawczość · LLM09 Dezinformacja T7 Niedostosowane i zwodnicze zachowania · T8 Niezaprzeczalność i możliwość śledzenia · T10 Przytłoczenie nadzoru ludzkiego Brak możliwości śledzenia agenta / Manipulacja człowiekiem
+ASI 09 – Wykorzystanie zaufania człowiek-agent LLM01:2025 Wstrzyknięcie promptu · LLM05:2025 Nieprawidłowa obsługa wyników · LLM06:2025 Nadmierna sprawczość · LLM09 Dezinformacja T7 Niedostosowane i zwodnicze zachowania · T8 Odrzucenie i niemożność śledzenia · T10 Przytłoczenie nadzoru ludzkiego Brak możliwości śledzenia agenta / Manipulacja człowiekiem
 
-ASI 10 – Nieuczciwe agenty LLM02:2025 Ujawnienie wrażliwych informacji · LLM09:2025 Dezinformacja T13 Nieuczciwe agenty w systemach wieloagentowych · T14 Ataki ludzi na systemy wieloagentowe · T15 Manipulacja człowiekiem Integralność behawioralna (BI) · Bezpieczeństwo operacyjne (OS) · Naruszenia zgodności (CV)
+ASI 10 – Nieuczciwi agenci LLM02:2025 Ujawnienie wrażliwych informacji · LLM09:2025 Dezinformacja T13 Nieuczciwi agenci w systemach wieloagentowych · T14 Ataki ludzi na systemy wieloagentowe · T15 Manipulacja człowiekiem Integralność behawioralna (BI) · Bezpieczeństwo operacyjne (OS) · Naruszenia zgodności (CV)
 
 Uwagi
 
