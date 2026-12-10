@@ -25,7 +25,7 @@ ASI08 – Awarie kaskadowe: Diana Henderson
 
 ASI09 – Wykorzystanie zaufania człowiek-agent: Adam Morris
 
-ASI10 – Nieuczciwe agenty: Tomer Elias, Mo Sadek, Priyadharhshini Parthasarathy
+ASI10 – Nieuczciwi agenci: Tomer Elias, Mo Sadek, Priyadharhshini Parthasarathy
 
 ## Dodatkowi współautorzy
 
