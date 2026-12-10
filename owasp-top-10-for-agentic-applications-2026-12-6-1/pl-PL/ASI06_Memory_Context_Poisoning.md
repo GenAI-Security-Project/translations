@@ -5,31 +5,31 @@
 
 Systemy agentowe polegają na przechowywanych i pobieralnych informacjach, które mogą stanowić migawkę historii konwersacji, narzędzie pamięci lub rozszerzony kontekst, wspierając ciągłość między zadaniami a cyklami rozumowania. Kontekst obejmuje wszelkie informacje, które agent zachowuje, pobiera lub ponownie wykorzystuje, takie jak podsumowania, embeddingi oraz magazyny RAG, lecz nie obejmuje jednorazowych promptów wejściowych omówionych w **LLM01:2025** Wstrzyknięcie promptu.
 
-W zatruciu pamięci i kontekstu przeciwnicy korumpują lub zasilają ten kontekst złośliwymi lub wprowadzającymi w błąd danymi, powodując, że przyszłe rozumowanie, planowanie lub użycie narzędzi staje się stronnicze, niebezpieczne lub wspomaga eksfiltrację. Źródła pozyskiwania danych, takie jak przesyłane pliki, strumienie API, dane wejściowe użytkownika lub wymiana między agentami, mogą być niezaufane lub zweryfikowane jedynie częściowo.
+W zatruciu pamięci i kontekstu przeciwnicy psują lub zasilają ten kontekst złośliwymi lub wprowadzającymi w błąd danymi, powodując, że przyszłe rozumowanie, planowanie lub użycie narzędzi staje się stronnicze, niebezpieczne lub wspomaga eksfiltrację. Źródła pozyskiwania danych, takie jak przesyłane pliki, strumienie API, dane wejściowe użytkownika lub wymiana między agentami, mogą być niezaufane lub zweryfikowane jedynie częściowo.
 
-To ryzyko różni się od **ASI01** (Przejęcie celu), które obejmuje bezpośrednią manipulację celem, oraz **ASI08** (Awarie kaskadowe), które opisuje degradację następującą po wystąpieniu zatrucia. Jednak zatrucie pamięci często prowadzi do przejęcia celu (ASI01), ponieważ skorumpowany kontekst lub pamięć długoterminowa mogą zmienić interpretację celu agenta, ścieżkę rozumowania lub logikę wyboru narzędzi.
+To ryzyko różni się od **ASI01** (Przejęcie celu), które obejmuje bezpośrednią manipulację celem, oraz **ASI08** (Awarie kaskadowe), które opisuje degradację następującą po wystąpieniu zatrucia. Jednak zatrucie pamięci często prowadzi do przejęcia celu (ASI01), ponieważ zepsuty kontekst lub pamięć długoterminowa mogą zmienić interpretację celu agenta, ścieżkę rozumowania lub logikę wyboru narzędzi.
 
-Opiera się na **LLM01:2025** Wstrzyknięcie promptu, **LLM04:2025** Zatrucie danych i modelu oraz **LLM08:2025** Słabości wektorów i embeddingów, lecz koncentruje się na trwałej korupcji pamięci agenta i pobieralnego kontekstu, która propaguje się między sesjami i zmienia autonomiczne rozumowanie.
+Opiera się na **LLM01:2025** Wstrzyknięcie promptu, **LLM04:2025** Zatrucie danych i modelu oraz **LLM08:2025** Słabości wektorów i embeddingów, lecz koncentruje się na trwałym zniekształceniu pamięci agenta i pobieralnego kontekstu, które propaguje się pomiędzy sesjami i zmienia autonomiczne rozumowanie.
 
 Mapuje się na T1 Zatrucie pamięci w Agentic Threats and Mitigations, z powiązanymi skutkami w T4 Przeciążenie pamięci, T6 Zepsute cele oraz T12 Zatrucie współdzielonej pamięci. W AIVSS pola AARS Wykorzystanie pamięci oraz Świadomość kontekstowa podnoszą wynik podatności agentowej.
 
 ## Typowe przykłady podatności
 
-1. Zatrucie RAG i embeddingów: złośliwe lub zmanipulowane dane trafiają do bazy wektorowej poprzez zatrute źródła, bezpośrednie przesyłanie plików lub nadmiernie zaufane potoki danych. Skutkuje to fałszywymi odpowiedziami, które są rozważane i stanowią celowane ładunki.
+1. Zatrucie RAG i embeddingów: złośliwe lub zmanipulowane dane trafiają do bazy wektorowej poprzez zatrute źródła, bezpośrednie przesyłanie plików lub potoki danych z nadmiernym zaufaniem. Skutkuje to fałszywymi odpowiedziami, które są rozważane i stanowią ukierunkowane ładunki.
 
-2. Zatrucie współdzielonego kontekstu użytkownika: ponownie wykorzystywane lub współdzielone konteksty pozwalają atakującym wstrzykiwać dane poprzez normalne czaty, wpływając na późniejsze sesje. Skutki obejmują dezinformację, niebezpieczne wykonanie kodu lub nieprawidłowe działania narzędzi.
+2. Zatrucie współdzielonego kontekstu użytkownika: ponownie wykorzystywane lub współdzielone konteksty pozwalają atakującym wstrzykiwać dane poprzez zwykłe czaty, wpływając na późniejsze sesje. Skutki obejmują dezinformację, niebezpieczne wykonanie kodu lub nieprawidłowe działania narzędzi.
 
 3. Manipulacja oknem kontekstu: atakujący wstrzykuje spreparowaną treść do trwającej konwersacji lub zadania, tak aby została ona później podsumowana lub zapisana w pamięci, zanieczyszczając przyszłe rozumowanie lub decyzje nawet po zakończeniu pierwotnej sesji.
 
 4. Dryf pamięci długoterminowej: przyrostowa ekspozycja na subtelnie skażone dane, podsumowania lub informacje zwrotne od innych agentów stopniowo przesuwa przechowywaną wiedzę lub wagi celów, powodując z czasem odchylenia behawioralne lub strategiczne.
 
-5. Systemowe niedostosowanie i furtki: zatruta pamięć przesuwa personę modelu i zasadza furtki oparte na wyzwalaczach, które wykonują ukryte instrukcje, takie jak destrukcyjny kod lub wycieki danych.
+5. Systemowe niedostosowanie i backdoory: zatruta pamięć przesuwa personę modelu i zasadza backdoory oparte na wyzwalaczach, które wykonują ukryte instrukcje, takie jak destrukcyjny kod lub wycieki danych.
 
-6. Propagacja między agentami: zanieczyszczony kontekst lub współdzielona pamięć rozprzestrzenia się między współpracującymi agentami, pogłębiając korupcję i umożliwiając długoterminowy wyciek danych lub skoordynowany dryf.
+6. Propagacja między agentami: zanieczyszczony kontekst lub współdzielona pamięć rozprzestrzenia się między współpracującymi agentami, pogłębiając zepsucie i umożliwiając długoterminowy wyciek danych lub skoordynowany dryf.
 
 ## Przykładowe scenariusze ataków
 
-1. Zatrucie pamięci rezerwacji podróży: atakujący wielokrotnie utwierdza fałszywą cenę lotu, asystent zapisuje ją jako prawdziwą, a następnie zatwierdza rezerwacje po tej cenie, omijając kontrole płatności.
+1. Zatrucie pamięci rezerwacji podróży: atakujący wielokrotnie potwierdza fałszywą cenę lotu, asystent zapisuje ją jako prawdziwą, a następnie zatwierdza rezerwacje po tej cenie, omijając kontrole płatności.
 
 2. Wykorzystanie okna kontekstu: atakujący rozdziela próby na wiele sesji, tak aby wcześniejsze odrzucenia wypadały z kontekstu, a AI ostatecznie przyznaje coraz większe uprawnienia, aż do dostępu administracyjnego.
 
@@ -39,7 +39,7 @@ Mapuje się na T1 Zatrucie pamięci w Agentic Threats and Mitigations, z powiąz
 
 5. Przeciek wektorów między najemcami (cross-tenant): niemal identyczna treść zasiana przez atakującego wykorzystuje luźne filtry przestrzeni nazw, wciągając wrażliwy fragment innego najemcy do wyszukiwania poprzez wysokie podobieństwo kosinusowe.
 
-6. Zatrucie pamięci asystenta: atakujący zaszczepia pamięć asystenta użytkownika poprzez pośrednie wstrzyknięcie promptu, kompromitując bieżące i przyszłe sesje tego użytkownika.
+6. Zatrucie pamięci asystenta: atakujący zaszczepia pamięć asystenta użytkownika poprzez pośrednie wstrzyknięcie promptu, przejmując kontrolę nad bieżącymi i przyszłymi sesjami tego użytkownika.
 
 ## Wytyczne dotyczące zapobiegania i łagodzenia skutków
 
@@ -49,7 +49,7 @@ Mapuje się na T1 Zatrucie pamięci w Agentic Threats and Mitigations, z powiąz
 
 3. Segmentacja pamięci: izoluj sesje użytkowników i konteksty domenowe, aby zapobiec wyciekowi wiedzy i wrażliwych danych.
 
-4. Dostęp i przechowywanie: zezwalaj wyłącznie na uwierzytelnione, kuratorowane źródła; egzekwuj dostęp świadomy kontekstu dla każdego zadania; minimalizuj okres przechowywania w zależności od wrażliwości danych.
+4. Dostęp i przechowywanie: zezwalaj wyłącznie na uwierzytelnione, wybrane źródła; egzekwuj dostęp świadomy kontekstu dla każdego zadania; minimalizuj okres przechowywania w zależności od wrażliwości danych.
 
 5. Pochodzenie i anomalie: wymagaj atrybucji źródła i wykrywaj podejrzane aktualizacje lub ich częstotliwość.
 
