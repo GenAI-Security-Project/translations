@@ -13,7 +13,7 @@
       "translator": "claude-code-session:claude-sonnet-5",
       "reviewer": "moeinfatehi",
       "reviewed_at": "2026-12-20",
-      "pr": 0
+      "pr": 113
     },
     "ASI03_Identity_and_Privilege_Abuse": {
       "status": "draft",
