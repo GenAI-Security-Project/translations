@@ -5,7 +5,7 @@
     "ASI01_Agent_Goal_Hijack": {
       "status": "reviewed",
       "source_commit": "a05b19b",
-      "translator": "claude-code-session:claude-sonnet-5",
+      "translator": "yura-leb",
       "reviewer": "a-moskvin",
       "reviewed_at": "2026-09-30",
       "pr": 21
@@ -13,7 +13,7 @@
     "ASI02_Tool_Misuse_and_Exploitation": {
       "status": "reviewed",
       "source_commit": "a05b19b",
-      "translator": "claude-code-session:claude-sonnet-5",
+      "translator": "yura-leb",
       "reviewer": "a-moskvin",
       "reviewed_at": "2026-09-30",
       "pr": 22
@@ -21,7 +21,7 @@
     "ASI03_Identity_and_Privilege_Abuse": {
       "status": "reviewed",
       "source_commit": "a05b19b",
-      "translator": "claude-code-session:claude-sonnet-5",
+      "translator": "yura-leb",
       "reviewer": "a-moskvin",
       "reviewed_at": "2026-09-30",
       "pr": 23
@@ -29,7 +29,7 @@
     "ASI04_Agentic_Supply_Chain_Vulnerabilities": {
       "status": "reviewed",
       "source_commit": "a05b19b",
-      "translator": "claude-code-session:claude-sonnet-5",
+      "translator": "yura-leb",
       "reviewer": "a-moskvin",
       "reviewed_at": "2026-09-29",
       "pr": 24
@@ -37,7 +37,7 @@
     "ASI05_Unexpected_Code_Execution_RCE": {
       "status": "reviewed",
       "source_commit": "a05b19b",
-      "translator": "claude-code-session:claude-sonnet-5",
+      "translator": "yura-leb",
       "reviewer": "a-moskvin",
       "reviewed_at": "2026-09-29",
       "pr": 25
@@ -45,7 +45,7 @@
     "ASI06_Memory_Context_Poisoning": {
       "status": "reviewed",
       "source_commit": "a05b19b",
-      "translator": "claude-code-session:claude-sonnet-5",
+      "translator": "nikiduki",
       "reviewer": "a-moskvin",
       "reviewed_at": "2026-09-30",
       "pr": 26
@@ -53,7 +53,7 @@
     "ASI07_Insecure_Inter_Agent_Communication": {
       "status": "reviewed",
       "source_commit": "a05b19b",
-      "translator": "claude-code-session:claude-sonnet-5",
+      "translator": "nikiduki",
       "reviewer": "a-moskvin",
       "reviewed_at": "2026-09-30",
       "pr": 28
@@ -61,7 +61,7 @@
     "ASI08_Cascading_Failures": {
       "status": "reviewed",
       "source_commit": "a05b19b",
-      "translator": "claude-code-session:claude-sonnet-5",
+      "translator": "nikiduki",
       "reviewer": "a-moskvin",
       "reviewed_at": "2026-09-30",
       "pr": 29
@@ -69,7 +69,7 @@
     "ASI09_Human_Agent_Trust_Exploitation": {
       "status": "reviewed",
       "source_commit": "a05b19b",
-      "translator": "claude-code-session:claude-sonnet-5",
+      "translator": "nikiduki",
       "reviewer": "a-moskvin",
       "reviewed_at": "2026-09-30",
       "pr": 30
@@ -77,7 +77,7 @@
     "ASI10_Rogue_Agents": {
       "status": "reviewed",
       "source_commit": "a05b19b",
-      "translator": "claude-code-session:claude-sonnet-5",
+      "translator": "nikiduki",
       "reviewer": "a-moskvin",
       "reviewed_at": "2026-09-30",
       "pr": 31
@@ -164,7 +164,7 @@
     "Letter_from_The_Agentic_Top_10_Leaders": {
       "status": "reviewed",
       "source_commit": "a05b19b",
-      "translator": "claude-code-session:claude-sonnet-5",
+      "translator": "nikiduki",
       "reviewer": "a-moskvin",
       "reviewed_at": "2026-09-30",
       "pr": 38
