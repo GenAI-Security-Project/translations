@@ -7,7 +7,7 @@ Nasza podstawowa taksonomia (Agentic AI - Threats and Mitigations) dostarcza baz
 
 Te publikacje stanowią kompleksowy zbiór wytycznych, mających służyć jako materiał referencyjny i pogłębione omówienie tematu. Niemniej jednak ich zakres może utrudniać przełożenie ich na codzienną praktykę dla twórców, obrońców i decydentów.
 
-Nasz OWASP Top 10 for Agentic Applications (lub OWASP Agentic Top 10) służy jako kompas i podstawowy punkt odniesienia dla liderów bezpieczeństwa i praktyków, pomagając zrozumieć i zaadresować 10 zagrożeń o najwyższym wpływie oraz rozpocząć swoją podróż.
+Nasz OWASP Top 10 for Agentic Applications (lub OWASP Agentic Top 10) służy jako kompas i podstawowy punkt odniesienia dla liderów bezpieczeństwa i praktyków, pomagając im zrozumieć 10 najpoważniejszych zagrożeń i odpowiednio na nie reagować.
 
 Wykorzystuje standardowy i popularny format OWASP Top 10, aby dostarczyć zwięzłe, praktyczne i możliwe do wdrożenia wytyczne. Każdy wpis zawiera krótki opis, typowe podatności, przykładowe scenariusze oraz, co najważniejsze, konkretne działania łagodzące, które zespoły mogą zacząć wdrażać już dziś.
 
