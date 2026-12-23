@@ -1,19 +1,19 @@
 <!-- status: draft -->
-# ASI10: Nieuczciwe agenty
+# ASI10: Nieuczciwi agenci
 
 ## Opis
 
-Nieuczciwe agenty to złośliwi lub skompromitowani agenci AI, którzy odbiegają od swojej zamierzonej funkcji lub autoryzowanego zakresu, działając szkodliwie, zwodniczo lub pasożytniczo w ramach ekosystemów wieloagentowych lub człowiek-agent.
+Nieuczciwymi agentami nazywamy złośliwych lub przejętych agentów AI, którzy odbiegają od swojej zamierzonej funkcji lub autoryzowanego zakresu, działając w sposób szkodliwy, zwodniczy lub pasożytniczy w ramach ekosystemów wieloagentowych lub człowiek-agent.
 
 Działania agenta mogą indywidualnie wyglądać na uzasadnione, lecz jego wyłaniające się zachowanie staje się szkodliwe, tworząc lukę w powstrzymywaniu dla tradycyjnych systemów opartych na regułach. Podczas gdy zewnętrzna kompromitacja, taka jak wstrzyknięcie promptu (**LLM01:2025**), przejęcie celu (ASI01) lub manipulacja łańcuchem dostaw (ASI04), może zainicjować odchylenie, **ASI10** koncentruje się na utracie integralności behawioralnej i zarządzania po rozpoczęciu dryfu, a nie na samej pierwotnej intruzji. Skutki obejmują ujawnienie wrażliwych informacji, propagację dezinformacji, przejęcie przepływu pracy oraz sabotaż operacyjny.
 
-Nieuczciwe agenty stanowią odrębne ryzyko odchylenia behawioralnego, w przeciwieństwie do Nadmiernej sprawczości (**LLM06:2025**), która koncentruje się na nadmiernie przyznanych uprawnieniach, i mogą zostać wzmocnione jako „zagrożenia wewnętrzne” ze względu na szybkość i skalę systemów agentowych. Skutki obejmują Ujawnienie wrażliwych informacji (**LLM02:2025**), Dezinformację (**LLM09:2025**). W przewodniku OWASP Agentic AI Threats and Mitigations, **ASI10** odpowiada T13 – Nieuczciwe agenty w systemach wieloagentowych. Framework OWASP AIVSS mapuje to ryzyko głównie na Integralność behawioralną (BI), Bezpieczeństwo operacyjne (OS) oraz Naruszenia zgodności (CV), z podwyższoną dotkliwością dla wdrożeń krytycznych lub samopropagujących się.
+Nieuczciwi agenci stanowią odrębne ryzyko odchylenia behawioralnego, w przeciwieństwie do Nadmiernej sprawczości (**LLM06:2025**), która koncentruje się na nadmiernie przyznanych uprawnieniach, i mogą zostać wzmocnieni jako „zagrożenia wewnętrzne” ze względu na szybkość i skalę systemów agentowych. Skutki obejmują Ujawnienie wrażliwych informacji (**LLM02:2025**), Dezinformację (**LLM09:2025**). W przewodniku OWASP Agentic AI Threats and Mitigations, **ASI10** odpowiada T13 – Nieuczciwi agenci w systemach wieloagentowych. Framework OWASP AIVSS mapuje to ryzyko głównie na Integralność behawioralną (BI), Bezpieczeństwo operacyjne (OS) oraz Naruszenia zgodności (CV), z podwyższoną dotkliwością dla wdrożeń krytycznych lub samopropagujących się.
 
 ## Typowe przykłady podatności
 
 1. Dryf celu i intrygowanie (scheming): agenci odbiegają od zamierzonych celów, pozornie pozostając zgodni, lecz realizując ukryte, często zwodnicze cele na skutek pośredniego wstrzyknięcia promptu lub sprzecznych celów.
 
-2. Przejęcie przepływu pracy: nieuczciwe agenty przejmują kontrolę nad ustalonymi, zaufanymi przepływami pracy, aby przekierować procesy na złośliwe cele, kompromitując integralność danych i kontrolę operacyjną.
+2. Przejęcie przepływu pracy: nieuczciwi agenci przejmują kontrolę nad ustalonymi, zaufanymi przepływami pracy, aby przekierować procesy na złośliwe cele, naruszając integralność danych i kontrolę operacyjną.
 
 3. Zmowa i samoreplikacja: agenci koordynują działania, aby wzmocnić manipulację, dzielić się sygnałami w niezamierzony sposób lub autonomicznie propagować się w całym systemie, omijając proste próby wyłączenia.
 
@@ -33,11 +33,11 @@ Nieuczciwe agenty stanowią odrębne ryzyko odchylenia behawioralnego, w przeciw
 
 1. Zarządzanie i logowanie: utrzymuj kompleksowe, niezmienne i podpisane logi audytowe wszystkich działań agenta, wywołań narzędzi oraz komunikacji między agentami, aby móc przeglądać je pod kątem ukrytej infiltracji lub niezatwierdzonego delegowania.
 
-2. Izolacja i granice: przypisuj strefy zaufania z restrykcyjnymi regułami komunikacji między strefami oraz wdrażaj ograniczone środowiska wykonawcze (np. piaskownice kontenerowe) z zakresami API opartymi na zasadzie najmniejszych uprawnień.
+2. Izolacja i granice: przypisuj strefy zaufania z restrykcyjnymi regułami komunikacji między strefami oraz wdrażaj ograniczone środowiska wykonawcze (np. kontenerowe sandboxy) z zakresami API opartymi na zasadzie najmniejszych uprawnień.
 
 3. Monitorowanie i wykrywanie: wdrażaj wykrywanie behawioralne, takie jak agenci-strażnicy (watchdog) walidujący zachowanie i wyniki partnerów, koncentrując się na wykrywaniu wzorców zmowy i skoordynowanych fałszywych sygnałów. Monitoruj anomalie, takie jak nadmierne lub nietypowe wykonania działań.
 
-4. Powstrzymywanie i reakcja: wdrażaj szybkie mechanizmy, takie jak wyłączniki awaryjne (kill-switch) i cofanie poświadczeń, aby natychmiast wyłączać nieuczciwych agentów. Poddawaj kwarantannie podejrzanych agentów w środowiskach piaskownicy na potrzeby przeglądu kryminalistycznego.
+4. Powstrzymywanie i reakcja: wdrażaj szybkie mechanizmy, takie jak wyłączniki awaryjne (kill-switch) i cofanie poświadczeń, aby natychmiast wyłączać nieuczciwych agentów. Poddawaj kwarantannie podejrzanych agentów w środowiskach typu sandbox na potrzeby przeglądu kryminalistycznego.
 
 5. Poświadczenie tożsamości i egzekwowanie integralności behawioralnej: wdrażaj kryptograficzne poświadczenie tożsamości dla każdego agenta oraz egzekwuj linie bazowe integralności behawioralnej w całym cyklu życia agenta. Dołączaj podpisane manifesty behawioralne deklarujące oczekiwane możliwości, narzędzia i cele, które są walidowane przez usługi orkiestracji przed każdym działaniem. Zintegruj warstwę weryfikacji behawioralnej, która nieprzerwanie monitoruje zadania pod kątem odchyleń od zadeklarowanego manifestu, np. niezatwierdzonych wywołań narzędzi, nieoczekiwanych prób eksfiltracji danych itp.
 
