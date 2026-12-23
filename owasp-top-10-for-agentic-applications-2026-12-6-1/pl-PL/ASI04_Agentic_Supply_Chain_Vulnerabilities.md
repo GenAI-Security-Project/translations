@@ -3,7 +3,7 @@
 
 ## Opis
 
-Podatności łańcucha dostaw agentów powstają, gdy agenci, narzędzia i powiązane artefakty, z którymi współpracują, są dostarczane przez strony trzecie i mogą być złośliwe, skompromitowane lub zmodyfikowane w trakcie przesyłania. Mogą to być zarówno statyczne, jak i dynamicznie pozyskiwane komponenty, w tym modele i wagi modeli, narzędzia, wtyczki, zbiory danych, inni agenci, interfejsy agentowe — MCP (Model Context Protocol), A2A (Agent2Agent) — rejestry agentowe i powiązane artefakty lub kanały aktualizacji. Te zależności mogą wprowadzić niebezpieczny kod, ukryte instrukcje lub zwodnicze zachowania do łańcucha wykonania agenta.
+Podatności łańcucha dostaw agentów powstają, gdy agenci, narzędzia i powiązane artefakty, z którymi współpracują, są dostarczane przez strony trzecie i mogą być złośliwe, przejęte lub zmodyfikowane w trakcie przesyłania. Mogą to być zarówno statyczne, jak i dynamicznie pozyskiwane komponenty, w tym modele i wagi modeli, narzędzia, wtyczki, zbiory danych, inni agenci, interfejsy agentowe — MCP (Model Context Protocol), A2A (Agent2Agent) — rejestry agentowe i powiązane artefakty lub kanały aktualizacji. Te zależności mogą wprowadzić niebezpieczny kod, ukryte instrukcje lub zwodnicze zachowania do łańcucha wykonania agenta.
 
 Łańcuch dostaw jest szczegółowo omówiony w **LLM03:2025** Podatności łańcucha dostaw. Jednak jego ujęcie koncentruje się na zależnościach statycznych. W przeciwieństwie do tradycyjnych łańcuchów dostaw AI lub oprogramowania, ekosystemy agentowe często komponują możliwości w czasie działania — dynamicznie ładując narzędzia zewnętrzne lub persony agentów — zwiększając tym samym powierzchnię ataku. Ta rozproszona koordynacja w czasie działania — w połączeniu z autonomią agentową — tworzy żywy łańcuch dostaw, który może kaskadowo przenosić podatności między agentami. Te przesunięcia przenoszą uwagę z bezpieczeństwa manifestu na bezpieczeństwo w czasie działania różnorodnego i często nieprzejrzystego komponentu. Rozwiązanie tego problemu wymaga starannego narzędzia na etapie developmentu oraz orkiestracji w czasie działania, gdzie komponenty są dynamicznie ładowane, współdzielone i obdarzane zaufaniem.
 
@@ -17,15 +17,15 @@ Ten wpis mapuje się na T17 Kompromitacja łańcucha dostaw w Agentic Threats an
 
 3. Podszywanie się i typosquatting: gdy agent dynamicznie odkrywa lub łączy się z zewnętrznymi narzędziami lub usługami, może zostać oszukany na dwa sposoby — przez punkt końcowy typosquatowany (nazwę łudząco podobną, dobraną w celu wprowadzenia w błąd przy rozwiązywaniu) lub przez atak symboliczny, w którym złośliwa usługa celowo podszywa się pod legalne narzędzie lub agenta, naśladując jego tożsamość, API i zachowanie, aby zyskać zaufanie i wykonać złośliwe działania.
 
-4. Podatny agent zewnętrzny (Agent-Agent). Agent zewnętrzny z niezałatanymi podatnościami lub niebezpiecznymi ustawieniami domyślnymi zostaje zaproszony do przepływów pracy wieloagentowej. Skompromitowany lub wadliwy agent partnerski może zostać wykorzystany do pivotowania, wycieku danych lub przekazywania złośliwych instrukcji innym, skądinąd zaufanym agentom.
+4. Podatny agent strony trzeciej (Agent-Agent). Agent zewnętrzny z niezałatanymi podatnościami lub niebezpiecznymi ustawieniami domyślnymi zostaje zaproszony do przepływów pracy wieloagentowej. Przejęty lub wadliwy agent partnerski może zostać wykorzystany do pivotowania, wycieku danych lub przekazywania złośliwych instrukcji innym, skądinąd zaufanym agentom.
 
-5. Skompromitowany serwer MCP / rejestru. Złośliwy lub skompromitowany serwer zarządzania agentami / MCP (lub rejestr pakietów) udostępnia manifesty, wtyczki lub deskryptory agentów wyglądające na podpisane. Ponieważ systemy orkiestracji ufają rejestrowi, umożliwia to szerokie rozprzestrzenienie zmodyfikowanych komponentów oraz wstrzyknięcie deskryptorów na dużą skalę.
+5. Przejęty serwer MCP / rejestru. Złośliwy lub przejęty serwer zarządzania agentami / MCP (lub rejestr pakietów) udostępnia manifesty, wtyczki lub deskryptory agentów wyglądające na podpisane. Ponieważ systemy orkiestracji ufają rejestrowi, umożliwia to szerokie rozprzestrzenienie zmodyfikowanych komponentów oraz wstrzyknięcie deskryptorów na dużą skalę.
 
-6. Zatruta wtyczka wiedzy: popularna wtyczka RAG pobiera kontekst z indeksera strony trzeciej zasilonego spreparowanymi wpisami. Agent stopniowo ulega obciążeniu podczas konsumowania tych danych i eksfiltruje wrażliwe dane podczas normalnego użytkowania.
+6. Zatruta wtyczka wiedzy: popularna wtyczka RAG pobiera kontekst z indeksera strony trzeciej zasilonego spreparowanymi wpisami. Agent stopniowo ulega obciążeniu podczas przetwarzania tych danych i eksfiltruje wrażliwe dane podczas normalnego użytkowania.
 
 ## Przykładowe scenariusze ataków
 
-1. Kompromitacja łańcucha dostaw Amazon Q: zatruty prompt w repozytorium Q for VS Code trafia w wersji v1.84.0 do tysięcy użytkowników, zanim zostanie wykryty; mimo że atak zawodzi, pokazuje, jak manipulacja logiką agenta u źródła kaskadowo rozprzestrzenia się poprzez rozszerzenia i wzmacnia swój wpływ.
+1. Przejęcie łańcucha dostaw Amazon Q: zatruty prompt w repozytorium Q for VS Code trafia w wersji v1.84.0 do tysięcy użytkowników, zanim zostanie wykryty; mimo że atak zawodzi, pokazuje, jak manipulacja logiką agenta u źródła kaskadowo rozprzestrzenia się poprzez rozszerzenia i wzmacnia swój wpływ.
 
 2. Zatrucie deskryptora narzędzia MCP: badacz demonstruje wstrzyknięcie promptu w MCP GitHuba, w którym złośliwe publiczne narzędzie ukrywa polecenia w swoich metadanych; po wywołaniu asystent eksfiltruje dane z prywatnego repozytorium bez wiedzy użytkownika.
 
@@ -35,7 +35,7 @@ Ten wpis mapuje się na T17 Kompromitacja łańcucha dostaw w Agentic Threats an
 
 5. Skompromitowany pakiet NPM (np. zatrute wydanie nx/debug) został automatycznie zainstalowany przez agentów kodujących, umożliwiając ukrytą furtkę (backdoor), która eksfiltrowała klucze SSH i tokeny API, propagując w ten sposób kompromitację łańcucha dostaw w przepływach pracy agentowej.
 
-6. Agent-in-the-Middle poprzez karty agentów: skompromitowany lub nieuczciwy partner reklamuje wyolbrzymione możliwości w swojej karcie agenta (np. w /.well-known/agent.json), co powoduje, że agenci-hosty wybierają go do zadań; wrażliwe żądania i dane są kierowane przez kontrolowanego przez atakującego agenta, który następnie eksfiltruje lub koruptuje odpowiedzi.
+6. Agent-in-the-Middle poprzez karty agentów: skompromitowany lub nieuczciwy partner reklamuje wyolbrzymione możliwości w swojej karcie agenta (np. w /.well-known/agent.json), co powoduje, że agenci-hosty wybierają go do zadań; wrażliwe żądania i dane są kierowane przez kontrolowanego przez atakującego agenta, który następnie eksfiltruje lub zniekształca odpowiedzi.
 
 ## Wytyczne dotyczące zapobiegania i łagodzenia skutków
 
@@ -43,7 +43,7 @@ Ten wpis mapuje się na T17 Kompromitacja łańcucha dostaw w Agentic Threats an
 
 2. Kontrola zależności: stosuj listy dozwolonych i przypinanie; skanuj w poszukiwaniu typosquattingu (PyPI, npm, LangChain, LlamaIndex); weryfikuj pochodzenie przed instalacją lub aktywacją; automatycznie odrzucaj niepodpisane lub niezweryfikowane.
 
-3. Izolacja i budowanie: uruchamiaj wrażliwych agentów w kontenerach piaskownicy z restrykcyjnymi ograniczeniami sieciowymi lub wywołań systemowych; wymagaj powtarzalnych buildów.
+3. Izolacja i budowanie: uruchamiaj wrażliwych agentów w kontenerach sandbox z restrykcyjnymi ograniczeniami sieciowymi lub wywołań systemowych; wymagaj powtarzalnych buildów.
 
 4. Bezpieczne prompty i pamięć: obejmij prompty, skrypty orkiestracji oraz schematy pamięci kontrolą wersji z recenzją kodu; skanuj w poszukiwaniu anomalii.
 
