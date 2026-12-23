@@ -3,9 +3,12 @@
   "locale": "fa-IR",
   "sections": {
     "ASI01_Agent_Goal_Hijack": {
-      "status": "draft",
+      "status": "reviewed",
       "source_commit": "db54f59",
-      "translator": "claude-code-session:claude-sonnet-5"
+      "translator": "claude-code-session:claude-sonnet-5",
+      "reviewer": "moeinfatehi",
+      "reviewed_at": "2026-12-20",
+      "pr": 111
     },
     "ASI02_Tool_Misuse_and_Exploitation": {
       "status": "draft",
@@ -135,9 +138,9 @@
   },
   "summary": {
     "total": 26,
-    "draft": 26,
+    "draft": 25,
     "in_review": 0,
-    "reviewed": 0,
+    "reviewed": 1,
     "stale": 0,
     "migrated": 0
   }
