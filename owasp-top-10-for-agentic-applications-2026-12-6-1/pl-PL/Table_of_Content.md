@@ -109,7 +109,7 @@ Wytyczne dotyczące zapobiegania i łagodzenia skutków 34
 
 Odnośniki 35
 
-## ASI10: Nieuczciwe agenty 36
+## ASI10: Nieuczciwi agenci 36
 
 Opis 36
 
